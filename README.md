@@ -23,11 +23,3 @@ Blockchain provides a transparent and secure environment for DeFi applications. 
 ### 5. My Learning Experience
 I am exploring how DeFi applications work and learning about decentralized exchanges, liquidity, and stablecoins.
 
-### 6. Future Learning Goals
-- Understand how liquidity pools operate.
-- Explore decentralized exchanges on Base.
-- Learn about USDC and stablecoins.
-- Study DeFi security and smart contract risks.
-- Explore real-world DeFi applications.
-
-**Learning DeFi is an important step toward understanding the future of decentralized finance.**
