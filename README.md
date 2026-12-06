@@ -30,4 +30,4 @@ I am exploring how DeFi applications work and learning about decentralized excha
 - Study DeFi security and smart contract risks.
 - Explore real-world DeFi applications.
 
-**Learning DeFi is an important step toward understanding the future of decentralized finance.**
+
